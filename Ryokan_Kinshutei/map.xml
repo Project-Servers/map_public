@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<map>
+    <name>旅館 錦繍亭</name>
+    <version>1.0.0</version>
+    <authors type="arrange">
+        <author type="original">inuinu3</author>
+        <author uuid="495d648c-d580-4251-9317-543274595c05"/>
+    </authors>
+    <location>
+        <player>18.2,17.9,-9.6,-89,-3</player>
+        <hunter>-18.3,18.0,-1.5,-85,8</hunter>
+        <jail>29.8,20.2,29.5,270,5</jail>
+        <rejail1>76.4,17.9,18.5,180,5</rejail1>
+        <rejail2>108.9,17.9,-70.1,84,-1</rejail2>
+        <opg>4.3,17.9,-6.4,-273,0</opg>
+        <shop>55.5,18.0,-22.4,451,-4</shop>
+    </location>
+    <start>
+        <membrane>12</membrane>
+        <bone>12</bone>
+        <feather>12</feather>
+    </start>
+    <spblock>2</spblock>
+    <auto_nightvision active="true"/>
+    <desc>紅葉に囲まれた旅館です。,このワールドはinuinu3氏制作の,「和風建築「霧の館」」,を改変して使用しています。</desc>
+    <subtitle>和風旅館で逃走中</subtitle>
+    <size map="M" hunter="2-3"/>
+    <regions>
+        <region active="true" id="OPGエリア" min="5,21,-10" max="-21,17,1" type="opg"/>
+    </regions>
+    <landmarks>
+        <landmark id="風呂場" icon="WATER_BUCKET" loc="88.9,19.0,-14.2"/>
+        <landmark id="中庭" icon="SHORT_GRASS" loc="104.9,18.0,-41.3"/>
+        <landmark id="枯山水" icon="GRAVEL" loc="57.3,17.9,-57.2"/>
+        <landmark id="正面玄関" icon="SPRUCE_DOOR" loc="57.3,18.0,-22.5"/>
+        <landmark id="裏口１" icon="ACACIA_DOOR" loc="99.4,17.9,-15.5"/>
+        <landmark id="裏口２" icon="ACACIA_DOOR" loc="124.7,17.9,-24.4"/>
+        <landmark id="裏口３" icon="ACACIA_DOOR" loc="79.1,17.9,-68.8"/>
+        <landmark id="2F:子供部屋" icon="BEEHIVE" loc="83.9,27.0,-54.6"/>
+    </landmarks>
+    <npcs>
+        <npc loc="69.7,19.0,-9.7"/>
+        <npc loc="68.6,19.1,-52.3"/>
+        <npc loc="135.9,19.1,-33.3"/>
+        <npc loc="130.7,19.0,-57.3"/>
+        <npc loc="101.9,20.1,-62.9"/>
+        <npc loc="84.4,27.0,-51.7"/>
+        <npc loc="63.1,28.0,-42.0"/>
+        <npc loc="108.4,18.1,-9.0"/>
+        <npc loc="68.4,18.0,30.4"/>
+        <npc loc="139.4,17.9,-47.5"/>
+        <npc loc="105.7,18.0,-38.6"/>
+    </npcs>
+    <watch>true</watch>
+    <opg_tp>false</opg_tp>
+    <timezone>1</timezone>
+    <field>0</field>
+</map>
