@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<map>
+    <name>パンプキン・ハロウィン</name>
+    <version>1.0.0</version>
+    <authors type="arrange">
+        <author type="original">kyo @kyo21787974</author>
+        <author uuid="495d648c-d580-4251-9317-543274595c05"/>
+    </authors>
+    <location>
+        <player>51.5,18.0,-176.5,-359,2</player>
+        <hunter>51.6,18.0,-209.6,-356,0</hunter>
+        <jail>54.5,20.0,-37.1,-359,1</jail>
+        <rejail1>115.1,17.9,-117.3,-719,-3</rejail1>
+        <rejail2>6.5,18.0,-23.1,-540,3</rejail2>
+        <opg>51.5,18.0,-186.9,-540,-3</opg>
+        <shop>-19.3,18.0,-92.5,-91,5</shop>
+    </location>
+    <start>
+        <membrane>12</membrane>
+        <bone>12</bone>
+        <feather>12</feather>
+    </start>
+    <spblock>2</spblock>
+    <auto_nightvision active="true"/>
+    <desc>ハロウィンイメージのマップです。,このワールドはkyo氏制作の,「Diverse Halloween」,を改変して使用しています。</desc>
+    <subtitle>ハロウィンな世界で逃走中</subtitle>
+    <size map="M" hunter="2"/>
+    <regions>
+        <region active="true" id="OPGエリア" min="55,26,-185" max="47,16,-211" type="opg"/>
+    </regions>
+    <landmarks>
+        <landmark id="かぼちゃ畑" icon="PUMPKIN" loc="23.7,18.0,-145.2"/>
+        <landmark id="養蜂場" icon="HONEYCOMB_BLOCK" loc="12.3,18.0,-96.3"/>
+        <landmark id="城" icon="CARVED_PUMPKIN" loc="51.8,23.0,-101.7"/>
+        <landmark id="墓" icon="TOTEM_OF_UNDYING" loc="104.9,18.0,-87.5"/>
+    </landmarks>
+    <npcs>
+        <npc loc="-20.0,18.0,-119.3"/>
+        <npc loc="21.3,18.0,-137.5"/>
+        <npc loc="51.8,23.0,-102.6"/>
+        <npc loc="-19.3,18.0,-80.4"/>
+        <npc loc="-2.5,18.1,-65.6"/>
+        <npc loc="53.6,30.0,-89.9"/>
+        <npc loc="110.1,18.0,-76.7"/>
+        <npc loc="100.1,18.0,-100.3"/>
+        <npc loc="98.9,18.0,-138.2"/>
+        <npc loc="71.8,18.0,-156.3"/>
+        <npc loc="-3.5,19.0,-99.2"/>
+        <npc loc="71.6,18.0,-168.7"/>
+    </npcs>
+    <watch>true</watch>
+    <opg_tp>false</opg_tp>
+    <timezone>1</timezone>
+    <field>0</field>
+</map>
